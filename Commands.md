@@ -1,17 +1,23 @@
-**New**
+Prtgn uses CLI commands to do things. These commands start with `prtgn` before having the command and then arguments.
 
-Discription: Create a new .prtgn file
-
-Usage: `prtgn new <filename>`
-
-Example: `prtgn new ram_cash`
+This page goes through the different commands and what they do.
 
 ----------
+----------
 
-**Open**
+### New
 
-Discription: Open an existing .prtgn file
+**Discription:** Create a new .prtgn file
 
-Usage: `prtgn open <filename>`
+**Usage:** `prtgn new <filename>`
 
-Example: `prtgn open ram_cash.prtgn`
+**Example:** `prtgn new ram_cash`
+
+
+### Open
+
+**Discription:** Open an existing .prtgn file
+
+**Usage:** `prtgn open <filename>`
+
+**Example:** `prtgn open ram_cash.prtgn`
