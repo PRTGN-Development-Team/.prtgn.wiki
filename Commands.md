@@ -5,19 +5,10 @@ This page goes through the different commands and what they do.
 ----------
 ----------
 
-### New
+### Init
 
-**Discription:** Create a new .prtgn file
+**Discription:** Create or edit a .prtgn file
 
-**Usage:** `prtgn new <filename>`
+**Usage:** `prtgn init <filename>`
 
-**Example:** `prtgn new ram_cash`
-
-
-### Open
-
-**Discription:** Open an existing .prtgn file
-
-**Usage:** `prtgn open <filename>`
-
-**Example:** `prtgn open ram_cash.prtgn`
+**Example:** `prtgn inti ram_cash.prtgn`
