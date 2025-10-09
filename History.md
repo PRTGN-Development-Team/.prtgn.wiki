@@ -1,0 +1,1 @@
+This whole project started after seeing a video from [generic purple protogen](https://www.youtube.com/@genericpurpleprotogen1). That's kina it. I saw a video, thought about making a clippy knock off but as a protogen, and then thought that a suitable file format would be needed for that and now were here. One more file format added to the mix. 
