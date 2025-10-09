@@ -1,5 +1,0 @@
-Home
-
-History
-
-Commands
