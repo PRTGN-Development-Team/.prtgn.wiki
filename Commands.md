@@ -3,7 +3,6 @@ Prtgn uses CLI commands to do things. These commands start with `prtgn` before h
 This page goes through the different commands and what they do.
 
 ----------
-----------
 
 ### Init
 
