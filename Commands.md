@@ -10,4 +10,4 @@ This page goes through the different commands and what they do.
 
 **Usage:** `prtgn init <filename>`
 
-**Example:** `prtgn init ram_cash.prtgn`
+**Example:** `prtgn init ram_cash.prtgn` or `prtgn init ram_cash`
