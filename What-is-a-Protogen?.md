@@ -10,5 +10,8 @@ Protogens are an adapted version of the closed species 'Primagen' created by Mal
 
 *Certain "rare" Protogen features are allowed to be included freely. These elements include three sets of ears, multiple tails, wings, supernumerary limbs, etc.*' <sup>[Proto/Primagen wikifur]</sup>
 
+![Primagen vs Protogen image by Malice-risu](https://github.com/ExoticDG/.prtgn/blob/d42c95d7007697edefaded136b543bc529818c5c/wiki/450px-Protogen_And_Primagen_Comparison_Example.jpg)
+
+<sup>Image created by Malice-risu</sup>
 
 [Proto/Primagen wikifur]:https://en.wikifur.com/wiki/Protogen
